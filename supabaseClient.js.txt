@@ -1,0 +1,8 @@
+// supabaseClient.js
+import { createClient } from '@supabase/supabase-js'
+
+// นำค่ามาจากหน้า Project Settings > API ใน Supabase
+const supabaseUrl = 'https://your-project.id.supabase.co' 
+const supabaseKey = 'your-anon-key' 
+
+export const supabase = createClient(supabaseUrl, supabaseKey)
